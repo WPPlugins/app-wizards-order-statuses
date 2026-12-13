@@ -1,0 +1,10 @@
+.cosw-screen .cosw-table { max-width: 1100px; margin-top: 1em; }
+.cosw-screen .cosw-table mark.order-status { display: inline-flex; line-height: 2.5em; border-radius: 4px; padding: 0 1em; background: #e5e5e5; color: #454545; }
+.cosw-screen .cosw-table mark.order-status.status-processing { background: #c6e1c6; color: #5b841b; }
+.cosw-screen .cosw-table mark.order-status.status-completed { background: #c8d7e1; color: #2e4453; }
+.cosw-screen .cosw-table mark.order-status.status-on-hold { background: #f8dda7; color: #94660c; }
+.cosw-screen .cosw-table mark.order-status.status-failed { background: #eba3a3; color: #761919; }
+.cosw-screen .cosw-form .form-table th { width: 200px; }
+.cosw-screen .cosw-delete { color: #b32d2e; }
+.cosw-screen .cosw-pro-note { background: #fff; border: 1px solid #c3c4c7; border-left: 4px solid #7f54b3; padding: 0.25em 1.5em 0.5em; margin-top: 1.5em; max-width: 640px; }
+.cosw-screen .cosw-pro-note ul { list-style: disc; margin-left: 1.5em; }
